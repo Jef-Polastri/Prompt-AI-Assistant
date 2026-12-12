@@ -108,5 +108,8 @@ Add the environment variables configured in .env.local to the Vercel Project Set
 Deploy!
 
 📄 License
-This repository is proprietary software available for asset acquisition.
+This repository is proprietary software available for asset acquisition. 
+
+<img width="550" height="309" alt="image" src="https://github.com/user-attachments/assets/3993af1c-506a-45af-bcaa-6efa83f85840" />
+
 
