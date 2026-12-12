@@ -3,6 +3,9 @@ Markdown
 
 Prompt.ai is an enterprise-grade SaaS platform designed to bridge the gap between complex relational databases and business intelligence. By leveraging natural language processing, users can query their databases (PostgreSQL, MySQL, SQL Server, Oracle) in plain text, receive real-time structured insights, and instantly export executive reports.
 
+# Prompt AI  - Video
+
+https://github.com/user-attachments/assets/8f9368b6-3de0-4812-93f5-7ae16d14aa34
 ---
 
 ## ✨ Key Features
@@ -109,7 +112,7 @@ Deploy!
 
 📄 License
 This repository is proprietary software available for asset acquisition. 
-https://github.com/user-attachments/assets/8f9368b6-3de0-4812-93f5-7ae16d14aa34
+
 
 
 
