@@ -110,6 +110,11 @@ Deploy!
 📄 License
 This repository is proprietary software available for asset acquisition. 
 
-<img width="550" height="309" alt="image" src="https://github.com/user-attachments/assets/3993af1c-506a-45af-bcaa-6efa83f85840" />
+
+
+https://github.com/user-attachments/assets/a9063b80-a763-4e4a-927e-e59ab7313b05
+
+<img width="1920" height="1080" alt="Prompt_ai_dashboard_print_v2" src="https://github.com/user-attachments/assets/9c003f36-63f9-453c-929e-9864e97569da" />
+
 
 
