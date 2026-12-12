@@ -6,6 +6,9 @@ Prompt.ai is an enterprise-grade SaaS platform designed to bridge the gap betwee
 # Prompt AI  - Video
 
 https://github.com/user-attachments/assets/8f9368b6-3de0-4812-93f5-7ae16d14aa34
+
+<img width="1920" height="1080" alt="Prompt_ai_dashboard_print_v2" src="https://github.com/user-attachments/assets/3b6bff1e-6041-4ac0-9fc6-dad05de4c0b7" />
+
 ---
 
 ## ✨ Key Features
